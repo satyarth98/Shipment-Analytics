@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/processed/
+reports/results.json
+reports/figures/
+.streamlit/
+.claude/

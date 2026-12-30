@@ -1,0 +1,7 @@
+{
+  "min_price_model_r2": 0.70,
+  "min_aa_p_value": 0.05,
+  "min_balance_p_value": 0.05,
+  "max_null_rate_analysis_set": 0.25,
+  "min_analysis_rows": 5000
+}
